@@ -1,0 +1,13 @@
+column,method,fill_value,missing_before
+hydraulic_pressure,column median,96.7869728,11
+coolant_pressure,column median,4.939960216,19
+air_system_pressure,column median,6.5051914,17
+coolant_temperature,column median,21.2,12
+hydraulic_oil_temperature,column median,47.7,16
+spindle_bearing_temperature,column median,35.1,7
+spindle_vibration,column median,1.008,12
+tool_vibration,column median,25.455,11
+spindle_speed,column median,20137.5,6
+voltage,column median,349.0,6
+torque,column median,24.64773607,21
+cutting,column median,2.78,7
