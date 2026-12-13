@@ -1,0 +1,13 @@
+,correlation_with_failure
+hydraulic_pressure,-0.5596822240008053
+torque,-0.4066378033884921
+spindle_bearing_temperature,-0.019455932337773308
+spindle_vibration,-0.018429899614492443
+hydraulic_oil_temperature,-0.012660135891060893
+tool_vibration,-0.005873279179476631
+voltage,0.005845136454728606
+air_system_pressure,0.009174934013649909
+coolant_temperature,0.16727505297175702
+coolant_pressure,0.1710583704326187
+spindle_speed,0.27487382625387735
+cutting,0.4494608540343351
