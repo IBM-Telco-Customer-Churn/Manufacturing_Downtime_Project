@@ -1,0 +1,24 @@
+# Byte-compiled / cache / build files
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Virtual environments & local config
+.env
+.venv/
+venv/
+env/
+
+# MLflow local database & run artifacts
+mlruns/
+mlflow.db
+mlflow.db-shm
+mlflow.db-wal
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
